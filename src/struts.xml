@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="GBK"?>
+<!DOCTYPE struts PUBLIC
+"-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+"http://struts.apache.org/dtds/struts-2.0.dtd">
+
+<struts>
+	<!-- 此处用constant元素定义常量 -->
+	<constant name="struts.devMode" value="true"/>
+	<!-- 定义资源文件的位置和类型 -->
+	<constant name="struts.custom.i18n.resources" value="properties/myMessages"/>
+	<!-- 设置应用使用的解析码 -->
+	<constant name="struts.i18n.encoding" value="GBK"/>
+	<!-- 设置应用使用的上传解析器类型 -->
+	<constant name="struts.multipart.parser" value="jakarta"/>
+	<!-- 指定使用按type的自动装配策略 -->
+	<constant name="struts.objectFactory.spring.autoWire" value="name"/>
+	<package name="struts2_ssh" extends="struts-default">
+		<action name="login" class="com.ascent.struts2.action.LoginAction">
+			<result name="error">/error.jsp</result>
+			<result name="success">/welcome.jsp</result>
+		</action>
+	</package>
+
+</struts>
